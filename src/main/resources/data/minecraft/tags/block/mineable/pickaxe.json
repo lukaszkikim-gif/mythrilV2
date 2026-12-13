@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "mythril:mythril_ore",
+    "mythril:deepslate_mythril_ore",
+    "mythril:mythril_block"
+  ]
+}

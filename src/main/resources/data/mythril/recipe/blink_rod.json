@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " EM",
+    " SE",
+    "S  "
+  ],
+  "key": {
+    "M": {
+      "item": "mythril:mythril_ingot"
+    },
+    "E": {
+      "item": "minecraft:ender_pearl"
+    },
+    "S": {
+      "item": "minecraft:blaze_rod"
+    }
+  },
+  "result": {
+    "id": "mythril:blink_rod",
+    "count": 1
+  }
+}

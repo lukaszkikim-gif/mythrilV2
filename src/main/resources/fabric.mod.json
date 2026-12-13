@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "mythril",
+  "version": "${version}",
+  "name": "Mythril",
+  "description": "Adds glowing Mythril ore, a vein-mining pickaxe, a Lightning Staff and a Blink Rod.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["com.mythril.MythrilMod"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "itemGroup.mythril": "Mythril",
+  "block.mythril.mythril_ore": "Mythril Ore",
+  "block.mythril.deepslate_mythril_ore": "Deepslate Mythril Ore",
+  "block.mythril.mythril_block": "Block of Mythril",
+  "item.mythril.raw_mythril": "Raw Mythril",
+  "item.mythril.mythril_ingot": "Mythril Ingot",
+  "item.mythril.mythril_pickaxe": "Mythril Pickaxe",
+  "item.mythril.mythril_sword": "Mythril Sword",
+  "item.mythril.lightning_staff": "Lightning Staff",
+  "item.mythril.blink_rod": "Blink Rod",
+  "tooltip.mythril.vein_pickaxe": "Sneak while mining ore to break the whole vein",
+  "tooltip.mythril.lightning_staff": "Right-click a distant block to smite it",
+  "tooltip.mythril.blink_rod": "Right-click to blink forward"
+}

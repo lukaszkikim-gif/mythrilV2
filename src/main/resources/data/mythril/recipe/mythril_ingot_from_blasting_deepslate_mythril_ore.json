@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "group": "mythril_ingot",
+  "ingredient": {
+    "item": "mythril:deepslate_mythril_ore"
+  },
+  "result": {
+    "id": "mythril:mythril_ingot"
+  },
+  "experience": 1.2,
+  "cookingtime": 100
+}

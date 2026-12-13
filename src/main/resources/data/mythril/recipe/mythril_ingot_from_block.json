@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "mythril:mythril_block"
+    }
+  ],
+  "result": {
+    "id": "mythril:mythril_ingot",
+    "count": 9
+  }
+}
